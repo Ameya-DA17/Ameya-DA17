@@ -2,9 +2,17 @@
 
 **Data Analyst | 2+ years of experience | SQL · Power BI · Excel · Python**
 
-I build reports and dashboards that help teams track performance and make decisions, with a focus on retail and quick commerce. I'm currently at **Swiggy Instamart** and pursuing an **MBA** (Manipal University Jaipur).
+I'm a Data Analyst with 2+ years of experience in MIS reporting, dashboarding and data analysis. I work with operational data in retail and quick commerce, building SQL queries, Power BI dashboards and Excel reports that teams use to track KPIs and make day-to-day decisions. I'm also pursuing an **MBA** at Manipal University Jaipur, focused on supply chain.
 
-📫 [ameyavaidya17@gmail.com](mailto:ameyavaidya17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaidya-ameya) · [HackerRank](https://www.hackerrank.com/profile/ameyavaidya17)
+📫 [ameyavaidya17@gmail.com](mailto:ameyavaidya17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaidya-ameya)
+
+### 💼 Experience
+
+**Swiggy Instamart** · Retail Excellence Executive (MIS & Reporting)
+MIS reporting and dashboards for quick-commerce store operations using SQL, Power BI and Excel.
+
+**Tata Motors** · Customer Data Analyst
+Customer data analysis and reporting to support business decisions.
 
 ### 🛠️ Tools
 
@@ -25,7 +33,6 @@ I build reports and dashboards that help teams track performance and make decisi
 | [Pizza Sales Analysis](https://github.com/Ameya-DA17/Pizza_Sales_SQL-Project) | SQL |
 | [Healthcare Analytics](https://github.com/Ameya-DA17/Healthcare-Analytics-SQL-Project) | SQL |
 | [Football Analysis](https://github.com/Ameya-DA17/Football-SQL-Project) | SQL |
-| [30 Days SQL Challenge](https://github.com/Ameya-DA17/TechFTQ-30-Days-SQL-Challenge) | SQL |
 | [Olist E-commerce Store Analysis](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis) | Excel |
 | [Bank Analytics Dashboard](https://github.com/Ameya-DA17/Excel_Bank-Analytics-Dashboard) | Excel |
 | [Insurance Analytics Dashboard](https://github.com/Ameya-DA17/Excel_Insurance-Analytics-Dashboard) | Excel |
