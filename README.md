@@ -34,6 +34,3 @@ Customer data analysis and reporting to support business decisions.
 | [US Hospital Quality Analysis](https://github.com/Ameya-DA17/Healthcare-Analytics-SQL-Project) | SQL, Excel |
 | [Football Analysis](https://github.com/Ameya-DA17/Football-SQL-Project) | SQL |
 | [Olist E-commerce Analysis](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis) | Power BI, Excel |
-| [Bank Analytics Dashboard](https://github.com/Ameya-DA17/Excel_Bank-Analytics-Dashboard) | Excel |
-| [Insurance Analytics Dashboard](https://github.com/Ameya-DA17/Excel_Insurance-Analytics-Dashboard) | Excel |
-| [Road Accident Dashboard](https://github.com/Ameya-DA17/Excel_Road-Accident-Dashboard) | Excel |
