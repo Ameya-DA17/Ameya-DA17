@@ -31,7 +31,7 @@ Customer data analysis and reporting to support business decisions.
 | Project | Tools |
 |---|---|
 | [Pizza Sales Analysis](https://github.com/Ameya-DA17/Pizza_Sales_SQL-Project) | SQL |
-| [US Hospital Quality Analysis](https://github.com/Ameya-DA17/Healthcare-Analytics-SQL-Project) | SQL, Power BI, Tableau, Excel |
+| [US Hospital Quality Analysis](https://github.com/Ameya-DA17/Healthcare-Analytics-SQL-Project) | SQL, Excel |
 | [Football Analysis](https://github.com/Ameya-DA17/Football-SQL-Project) | SQL |
 | [Olist E-commerce Analysis](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis) | Power BI, Excel |
 | [Bank Analytics Dashboard](https://github.com/Ameya-DA17/Excel_Bank-Analytics-Dashboard) | Excel |
