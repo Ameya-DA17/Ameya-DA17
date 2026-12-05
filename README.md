@@ -13,6 +13,10 @@ I build reports and dashboards that help teams track performance and make decisi
 ![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
+
+**Skills:** Business Intelligence · Data Visualization · Dashboard Development · MIS Reporting · KPI Tracking · Data Cleaning & EDA · Statistics · Power Query (ETL) · DAX
 
 ### 📂 Projects
 
