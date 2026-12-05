@@ -2,7 +2,7 @@
 
 **Data Analyst | 2+ years of experience | SQL · Power BI · Excel · Python**
 
-I'm a Data Analyst with 2+ years of experience in MIS reporting, dashboarding and data analysis. I work with operational data in retail and quick commerce, building SQL queries, Power BI dashboards and Excel reports that teams use to track KPIs and make day-to-day decisions. I'm also pursuing an **MBA** at Manipal University Jaipur, focused on supply chain.
+I'm a Data Analyst with 2+ years of experience in MIS reporting, dashboarding and data analysis. I work with operational data in retail and quick commerce, building SQL queries, Power BI dashboards and Excel reports that teams use to track KPIs and make day-to-day decisions. I'm also pursuing an **MBA** at Manipal University Jaipur, focused on Data Science & Analytics
 
 📫 [ameyavaidya17@gmail.com](mailto:ameyavaidya17@gmail.com) · [LinkedIn](https://www.linkedin.com/in/vaidya-ameya)
 
