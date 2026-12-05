@@ -11,7 +11,7 @@ I'm a Data Analyst with 2+ years of experience in MIS reporting, dashboarding an
 **Swiggy Instamart** · Retail Excellence Executive (MIS & Reporting)<br>
 MIS reporting and dashboards for quick-commerce store operations using SQL, Power BI and Excel.
 
-**Tata Motors** · Customer Data Analyst<br>
+**Tata Motors** · Custom Data Analyst<br>
 Customer data analysis and reporting to support business decisions.
 
 ### 🛠️ Tools
