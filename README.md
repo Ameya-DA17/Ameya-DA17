@@ -30,7 +30,7 @@ Customer data analysis and reporting to support business decisions.
 
 | Project | Tools |
 |---|---|
-| [Quick-Commerce Operations & Growth Analytics (Instamart-style)](https://github.com/Ameya-DA17/Instamart-Operations-Analytics) | Power BI, DAX, Python |
+| [Quick-Commerce Operations & Growth Analytics (Instamart-style)](https://github.com/Ameya-DA17/Instamart-Operations-Analytics) | Power BI, DAX |
 | [Olist E-commerce Analysis](https://github.com/Ameya-DA17/Excel_Olist-Store-Analysis) | Power BI, Excel |
 | [Insurance Sales Performance Dashboard](https://github.com/Ameya-DA17/Excel_Insurance-Analytics-Dashboard) | Power BI |
 | [US Hospital Quality Analysis](https://github.com/Ameya-DA17/Healthcare-Analytics-SQL-Project) | SQL, Excel |
